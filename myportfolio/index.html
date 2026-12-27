@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Christopher Obani — Frontend Developer building modern, responsive and user-friendly websites." />
+  <title>Christopher Obani | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Christopher Obani home">
+      <span class="brand-icon" aria-hidden="true">&lt;/&gt;</span><span>Portfolio</span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+    <a class="button button-small hire-button" href="#contact">Hire Me</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p>
+        <h1>Christopher <span>Obani</span></h1>
+        <p class="hero-role">Frontend Developer</p>
+        <p class="hero-description">I build modern, responsive and user-friendly<br class="desktop-break"> websites.</p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">View My Projects <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#contact">Contact Me</a>
+        </div>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.23-1.62-1.23-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15 1 .1.76 2.06 3.42 1.45.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.12-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.03.75 2.08V22c0 .29.2.63.77.52A11.1 11.1 0 0 0 12 .9Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 3.2a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.2 0h3.6v1.6h.1c.5-.9 1.7-1.9 3.5-1.9 3.8 0 4.5 2.5 4.5 5.7V21h-3.8v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9.5V9Z"/></svg>
+          </a>
+          <a href="https://x.com/" target="_blank" rel="noreferrer" aria-label="X">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 13.8 4.8 22H1.7l7.3-8.4L.8 2h6.5l4.4 7.6L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Portrait of Christopher">
+        <div class="purple-shape"></div>
+        <img src="assets/hero-portrait.jpg" alt="Christopher wearing a black hoodie" />
+      </div>
+      <a class="scroll-cue" href="#about"><span class="mouse"><i></i></span><span>Scroll Down</span><b>⌄</b></a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About <span>Me</span></h2></div>
+      <div class="about-content">
+        <div class="about-mark">&lt;/&gt;</div>
+        <div><h3>I'm a Frontend Developer</h3>
+          <p>I enjoy turning ideas into clean, accessible and responsive web experiences. I focus on writing maintainable code and building interfaces that feel simple and intuitive to use.</p>
+          <p>I'm always learning, improving my skills and looking for opportunities to work on meaningful projects.</p>
+          <a class="button" href="#contact">Let's Work Together <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">WHAT I'VE BUILT</p><h2>My <span>Projects</span></h2><p class="section-intro">A few projects that showcase my learning and development work.</p></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-art art-one">&lt;/&gt;</div><div class="project-info"><h3>Shawarma-Kingz</h3><p>A responsive food business website with a clean layout and mobile-friendly navigation.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="https://vincentokoliko598-cpu.github.io/shawarma-Kingz/" target="_blank" rel="noreferrer">View project ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-two">12<span>STREET</span></div><div class="project-info"><h3>12 Street Property</h3><p>A real-estate website concept for browsing and managing property listings.</p><div class="tags"><span>JavaScript</span><span>Node.js</span><span>MongoDB</span></div><a href="#contact">Project details ↗</a></div></article>
+        <article class="project-card"><div class="project-art art-three">✓</div><div class="project-info"><h3>React Todo App</h3><p>A task manager built to practise React state, editing tasks and local storage.</p><div class="tags"><span>React</span><span>TypeScript</span><span>CSS</span></div><a href="#contact">Project details ↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">MY TOOLKIT</p><h2>Skills &amp; <span>Technologies</span></h2></div>
+      <div class="skills-grid">
+        <div class="skill"><div><b>HTML5</b><span>90%</span></div><i><span style="width:90%"></span></i></div>
+        <div class="skill"><div><b>CSS3</b><span>85%</span></div><i><span style="width:85%"></span></i></div>
+        <div class="skill"><div><b>JavaScript</b><span>70%</span></div><i><span style="width:70%"></span></i></div>
+        <div class="skill"><div><b>React</b><span>60%</span></div><i><span style="width:60%"></span></i></div>
+        <div class="skill"><div><b>TypeScript</b><span>55%</span></div><i><span style="width:55%"></span></i></div>
+        <div class="skill"><div><b>Git &amp; GitHub</b><span>45%</span></div><i><span style="width:45%"></span></i></div>
+      </div>
+      <p class="skills-note">this are my skills i would like to improve them while working with a team.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>Let's <span>Connect</span></h2><p class="section-intro">I'm open to junior frontend opportunities, collaborations and freelance projects.</p></div>
+      <div class="contact-panel">
+        <div><h3>Let's build something great.</h3><p>Tell me a little about what you're working on and how I can help.</p><a class="contact-email" href="mailto:your-email@example.com">chisomobani26@gmail.com</a></div>
+        <a class="button" href="mailto:chisomobani26@gmail.com">Send Me an Email <span>→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-icon">&lt;/&gt;</span><span>Portfolio</span></a><p>© <span id="year"></span> Christopher Obani. Built with care.</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+  <script src="./js/script.js"></script>
+</body>
+</html>
